@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/mystyles.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+
+    * {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+   body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column; /*  يخلي العناصر فوق بعض */
+  align-items: center;    
+  min-height: 100vh;
+  background-size: cover;
+  gap: 30px;              /* مسافة بين الشريط والكروت */
+    font-family: 'Cairo', sans-serif;
+}
+
+.p{
+text-align: center; font-family: 'Cairo', sans-serif; background-color: #F2EAC9
+}
+
+@media (prefers-color-scheme: dark) {
+.p {
+    background-color: #2C2C2C; /* خلفية داكنة */
+    color: #eee;
+  }
+}
+</style>
+</head>
+<body>
+    
+    <div class="navbar">
+    <ul>
+<li>
+<a href="#" onclick="showSection('Vegan', event)">
+<span>Vegan</span>
+<span>Vegan</span>
+</a>
+</li>
+<li>
+<a href="#" onclick="showSection('High-Protein', event)">
+<span>High-Protein</span>
+<span>High-Protein</span>
+</a>
+</li>
+<li>
+<a href="#" onclick="showSection('Low-Calorie', event)">
+<span>Low-Calorie</span>
+<span>Low-Calorie</span>
+</a>
+<li>
+<a href="#" onclick="showSection('Keto', event)">
+<span>Keto</span>
+<span>Keto</span>
+</a>
+</li>
+<li>
+<a href="#" onclick="showSection('Drinks', event)">
+<span>Drinks</span>
+<span>Drinks</span>
+</a>
+</li>
+<li>
+<a href="#" onclick="showSection('Health-Boosting', event)">
+<span>Health-Boosting</span>
+<span>Health-Boosting</span>
+</a>
+</li>
+<li>
+<a href="#" onclick="showSection('Breakfast', event)">
+<span>Breakfast</span>
+<span>Breakfast</span>
+</a>
+</li>
+<li>
+<a href="#" onclick="showSection('Favorites', event)">
+<span>Favorites</span>
+</a>
+</li>
+</ul>
+</div>
+
+<p>اختر صنف من الشريط اعلاه واكتشف وصفات متنوعه حسب تفضيلاتك ⇪</p>
+
+<div class="section">
+
+<!-- الدائرتين -->
+
+<div class="cards-container">
+<div class="square">
+<span></span>
+<span></span>
+<span></span>
+<div class="circontent">
+<h2>EatingWell</h2>
+<p style="text-align: center; font-family: 'Cairo', sans-serif;
+">للمزيد من الوصفات الصحية المتنوعة وخطط الوجبات السهلة:</p>
+<a href="https://www.eatingwell.com" >اضغط هنا</a>
+</div>
+</div>
+
+<div class="square">
+<span></span>
+<span></span>
+<span></span>
+<div class="circontent">
+<h2>Rainbow Plant Life</h2>
+<p style="text-align: center; font-family: 'Cairo', sans-serif;
+">للمزيد من الوصفات النباتية:</p>
+<a href="https://rainbowplantlife.com/category/recipes/vegan-condiments-sauces/">اضغط هنا</a>
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- قسم ال vegan  -->
+<div id="Vegan" class="section" style="display: none;">
+ 
+<div class="mycard" data-id="1">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">نباتي خالي من البيض والحليب</h1>
+      <i class="meta-item">Vegan</i>
+      <i class="meta-item">egg-free and dairy-free</i>
+      <p class="info">وصفات نباتية 100% بدون أي منتجات ألبان أو بيض</p>
+   </div>
+   <a href="https://share.google/pFYsUJsUIq5uGKpZm" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="2">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">وصفات نباتية منخفضة السعرات</h1>
+      <i class="meta-item">Vegan</i>
+      <i class="meta-item">low-calorie</i>
+      <p class="info">وجبات نباتية خفيفة تناسب الدايت</p>
+   </div>
+   <a href="https://earthtoveg.com/category/recipe/300cal/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="3">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">نباتي عالي البروتين</h1>
+      <i class="meta-item">Vegan</i>
+      <i class="meta-item">high-protein</i>
+      <p class="info">وجبات نباتية غنية بالبروتين لدعم النشاط والطاقة</p>
+   </div>
+   <a href="https://rainbowplantlife.com/20-minute-high-protein-vegan-meals/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="4">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">نباتي خالي من الجلوتين</h1>
+      <i class="meta-item">Vegan</i>
+      <i class="meta-item"> gluten-free</i>
+      <p class="info">وصفات نباتية مناسبة لمن يعانون من حساسية الغلوتين</p>
+   </div>
+   <a href="https://rainbowplantlife.com/vegan-gluten-free-recipes/" class="btn">Let's Cook!</a>
+</div>
+</div>
+<!-- نهاية قسم ال vegan  -->
+
+<!-- قسم ال high-protein  -->
+<div id="High-Protein" class="section" style="display: none;">
+  
+  <div class="mycard" data-id="5">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">حلويات عالية البروتين</h1>
+      <i class="meta-item">High-protein</i>
+      <i class="meta-item">desserts</i>
+      <p class="info">حلويات لذيذة مع بروتين عالي</p>
+   </div>
+   <a href="https://terianncarty.com/high-protein-desserts/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="6">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">وجبات غداء عالية البروتين</h1>
+      <i class="meta-item">High-protein</i>
+      <i class="meta-item">lunch</i>
+      <p class="info">أطباق غداء غنية بالبروتين لإشباع الجسم والنشاط اليومي</p>
+   </div>
+   <a href="https://www.eatingwell.com/high-protein-lunch-recipes-to-make-forever-8712494" class="btn">Let's Cook!</a>
+</div>
+
+
+<div class="mycard" data-id="7">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">وجبات عشاء عالية البروتين</h1>
+      <i class="meta-item">High-protein</i>
+      <i class="meta-item">dinner</i>
+      <p class="info">أطباق عشاء صحية تحتوي على بروتين</p>
+   </div>
+   <a href="https://www.eatingwell.com/low-carb-high-protein-25-minute-dinner-recipes-11790376" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="8">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">إفطار غني بالبروتين</h1>
+      <i class="meta-item">High-protein</i>
+      <i class="meta-item">breakfast</i>
+      <p class="info">وجبات فطور تمنحك طاقة طويلة مع كمية بروتين عالية</p>
+   </div>
+   <a href="#" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="9">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">خالي من الجلوتين</h1>
+      <i class="meta-item">High-protein</i>
+      <i class="meta-item">Gluten-free</i>
+      <p class="info">وصفات عالية البروتين مناسبة لمن لديهم حساسية الغلوتين</p>
+   </div>
+   <a href="https://iowagirleats.com/gluten-free-and-high-protein-recipes/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="10">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">منخفض الدهون</h1>
+      <i class="meta-item">High-protein</i>
+      <i class="meta-item">Low-fat</i>
+      <p class="info">وجبات عالية البروتين مع تقليل الدهون لتوازن صحي</p>
+   </div>
+   <a href="https://www.eatingwell.com/gallery/7835714/high-protein-low-calorie-dinner-recipes/" class="btn">Let's Cook!</a>
+</div>
+
+</div>
+<!-- نهاية قسم ال high-protein  -->
+
+
+<!-- قسم ال low-calorie  -->
+<div id="Low-Calorie" class="section" style="display: none;">
+  
+  <div class="mycard" data-id="11">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">وجبات خفيفة قليلة السعرات</h1>
+      <i class="meta-item">Low-calorie</i>
+      <i class="meta-item">snacks</i>
+      <p class="info">سناكات وأطباق خفيفة تناسب الدايت اليومي</p>
+   </div>
+   <a href="https://www.bbc.co.uk/food/collections/low-calorie_recipes" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="12">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">خالي من الجلوتين</h1>
+      <i class="meta-item">Low-calorie</i>
+      <i class="meta-item">Gluten-free</i>
+      <p class="info">وصفات منخفضة السعرات مناسبة لمن يعانون من حساسية الغلوتين</p>
+   </div>
+   <a href="https://blog.myfitnesspal.com/12-gluten-free-weeknight-dinners-under-400-calories/" class="btn">Let's Cook!</a>
+</div>
+</div>
+<!-- نهاية قسم ال low-calorie  -->
+
+
+<!-- قسم ال keto  -->
+<div id="Keto" class="section" style="display: none;">
+  
+  <div class="mycard" data-id="13">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">إفطار كيتو</h1>
+      <i class="meta-item">Keto</i>
+      <i class="meta-item">breakfast</i>
+      <p class="info">وصفات فطور منخفضة الكربوهيدرات وغنية بالدهون الصحية</p>
+   </div>
+   <a href="https://www.delish.com/cooking/g4806/keto-breakfast/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="14">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">غداء كيتو</h1>
+      <i class="meta-item">Keto</i>
+      <i class="meta-item">lunch</i>
+      <p class="info">أطباق غداء مناسبة للكيتو مع مكونات قليلة الكربوهيدرات</p>
+   </div>
+   <a href="https://www.delish.com/cooking/nutrition/g28229401/keto-lunch-ideas/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="15">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">وجبات عشاء كيتو</h1>
+      <i class="meta-item">Keto</i>
+      <i class="meta-item">dinner</i>
+      <p class="info">عشاء صحي ومتوازن يناسب حمية الكيتو</p>
+   </div>
+   <a href="https://www.delish.com/cooking/g4798/easy-keto-diet-dinner-recipes/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="16">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">نباتي خالي من البيض</h1>
+      <i class="meta-item">Keto</i>
+      <i class="meta-item">egg-free</i>
+      <p class="info">وجبات كيتو نباتية بدون بيض</p>
+   </div>
+   <a href="https://meatfreeketo.com/tag/egg-free/" class="btn">Let's Cook!</a>
+</div>
+
+
+<div class="mycard" data-id="17">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">خالي من الجوز</h1>
+      <i class="meta-item">Keto</i>
+      <i class="meta-item">nut-free</i>
+      <p class="info">وصفات كيتو بدون مكسرات لمن لديهم حساسية</p>
+   </div>
+   <a href="https://peaceloveandlowcarb.com/category/nut-free/" class="btn">Let's Cook!</a>
+</div>
+
+
+<div class="mycard" data-id="18">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">خالي من منتجات الألبان</h1>
+      <i class="meta-item">Keto</i>
+      <i class="meta-item">dairy-free</i>
+      <p class="info">وجبات كيتو بدون حليب أو مشتقات الألبان</p>
+   </div>
+   <a href="https://peaceloveandlowcarb.com/category/dairy-free/" class="btn">Let's Cook!</a>
+</div>
+
+</div>
+<!-- نهاية قسم ال keto  -->
+
+<!-- قسم ال drinks  -->
+<div id="Drinks" class="section" style="display: none;">
+  
+  <div class="mycard" data-id="19">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">مشروب اخضر</h1>
+      <i class="meta-item">drinks</i>
+      <i class="meta-item">Green drinks</i>
+      <p class="info">عصير طبيعي بالخضار</p>
+   </div>
+   <a href="https://www.allrecipes.com/recipe/230642/healthy-green-juice/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="20"> 
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">خالي السكر</h1>
+      <i class="meta-item">drinks</i>
+      <i class="meta-item">Sugar-free</i>
+      <p class="info">مشروبات بدون أي سكر مضاف للحفاظ على الصحة</p>
+   </div>
+   <a href="https://food.ndtv.com/food-drinks/sugar-free-summer-drinks-that-are-delicious-and-healthy-recipes-inside-3998143" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="21">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">منخفض السعرات</h1>
+      <i class="meta-item">drinks</i>
+      <i class="meta-item">Low-calorie</i>
+      <p class="info">مشروبات خفيفة وقليلة السعرات للدايت اليومي</p>
+   </div>
+   <a href="https://www.eatingwell.com/recipes/18430/low-calorie/drinks/" class="btn">Let's Cook!</a>
+</div>
+</div>
+<!-- نهاية قسم ال drinks  -->
+
+
+<!-- قسم ال health boosting  -->
+<div id="Health-Boosting" class="section" style="display: none;">
+  
+  <div class="mycard" data-id="22">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">لتعزيز المناعة</h1>
+      <i class="meta-item">Health Boost</i>
+      <i class="meta-item">Immune-boosting</i>
+      <p class="info">وصفات تدعم جهاز المناعة</p>
+   </div>
+   <a href="https://www.everydayhealth.com/diet-nutrition/recipes-that-can-help-strengthen-your-immune-system/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="23">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">لتقوية القلب</h1>
+      <i class="meta-item">Health Boost</i>
+      <i class="meta-item">Heart-strengthening</i>
+      <p class="info">وجبات مفيدة لصحة القلب والأوعية الدموية</p>
+   </div>
+   <a href="https://www.momskitchenhandbook.com/20-tasty-heart-healthy-recipes/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="24">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">للوقاية من الأمراض المزمنة</h1>
+      <i class="meta-item">Health Boost</i>
+      <i class="meta-item">Chronic disease prevention</i>
+      <p class="info">أطعمة تساعد على تقليل مخاطر الأمراض المزمنة</p>
+   </div>
+   <a href="https://opentextbooks.library.arizona.edu/culinarymedicine/back-matter/appendix-b-recipes/" class="btn">Let's Cook!</a>
+</div>
+
+
+<div class="mycard" data-id="25">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+<div class="text">
+      <h1 class="food">خالي السكر</h1>
+      <i class="meta-item">Health Boost</i>
+      <i class="meta-item">Sugar-free</i>
+      <p class="info">وصفات لتعزيز الصحة بدون سكر مضاف</p>
+   </div>
+   <a href="https://www.eatingwell.com/gallery/7594585/30-days-no-sugar-added-recipes/" class="btn">Let's Cook!</a>
+</div>
+
+
+<div class="mycard" data-id="26">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+<div class="text">
+      <h1 class="food">خالي الجلوتين</h1>
+      <i class="meta-item">Health Boost</i>
+      <i class="meta-item">Gluten-free</i>
+      <p class="info">أطعمة صحية بدون جلوتين لمنع الحساسية</p>
+   </div>
+   <a href="https://sweetsavoryandsteph.com/category/dietary-preference/gluten-free-recipes/" class="btn">Let's Cook!</a>
+</div>
+
+
+<div class="mycard" data-id="27">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+<div class="text">
+      <h1 class="food">خالي الزيت</h1>
+      <i class="meta-item">Health Boost</i>
+      <i class="meta-item">Oil-free</i>
+      <p class="info">وصفات منخفضة الدهون والزيوت للحفاظ على الصحة</p>
+   </div>
+   <a href="https://ohsheglows.com/categories/recipes-2/food-allergies/allergies-oil-free/" class="btn">Let's Cook!</a>
+</div>
+
+
+<div class="mycard" data-id="28">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+<div class="text">
+      <h1 class="food">خالي من مشتقات الألبان</h1>
+      <i class="meta-item">Health Boost</i>
+      <i class="meta-item">Dairy-free</i>
+      <p class="info">أطباق صحية بدون حليب أو منتجاته</p>
+   </div>
+   <a href="https://makeitdairyfree.com/" class="btn">Let's Cook!</a>
+</div>
+
+</div>
+<!-- نهاية قسم ال health boosting  -->
+
+
+<!-- قسم ال Breakfast   -->
+<div id="Breakfast" class="section" style="display: none;">
+  
+  <div class="mycard" data-id="29">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">خالي سكر</h1>
+      <i class="meta-item">Breakfast</i>
+      <i class="meta-item">Sugar-free</i>
+      <p class="info">فطور صحي بدون سكر مضاف</p>
+   </div>
+   <a href="https://www.everydayhealth.com/healthy-recipes/easy-no-added-sugar-breakfast-recipes/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="30">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">منخفض السعرات</h1>
+      <i class="meta-item">Breakfast</i>
+      <i class="meta-item">Low-calorie</i>
+      <p class="info">وجبات فطور خفيفة مناسبة للدايت</p>
+   </div>
+   <a href="https://www.eatingwell.com/low-calorie-5-minute-breakfast-recipes-8784541" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="31">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+   <div class="text">
+      <h1 class="food">خالي من البيض</h1>
+      <i class="meta-item">Breakfast</i>
+      <i class="meta-item">Egg-free</i>
+      <p class="info">وصفات فطور بدون بيض</p>
+   </div>
+   <a href="https://www.tasteofhome.com/collection/breakfast-ideas-without-eggs/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="32">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+<div class="text">
+      <h1 class="food">خالي الجلوتين</h1>
+      <i class="meta-item">Breakfast</i>
+      <i class="meta-item">Gluten-free</i>
+      <p class="info">فطور مناسب لمن لديهم حساسية الغلوتين</p>
+   </div>
+   <a href="https://bojongourmet.com/gluten-free-breakfast-recipe-ideas/" class="btn">Let's Cook!</a>
+</div>
+
+<div class="mycard" data-id="33">
+   <div class="header">
+      <div class="icon">
+   <a href="#" class="fav-btn"><i class="fa-regular fa-heart"></i></a>
+      </div>
+   </div>
+<div class="text">
+      <h1 class="food">خالي من منتجات الألبان</h1>
+      <i class="meta-item">Breakfast</i>
+      <i class="meta-item">Dairy-free</i>
+      <p class="info">وجبات فطور بدون أي مشتقات ألبان</p>
+   </div>
+   <a href="https://www.fannetasticfood.com/dairy-free-breakfast-ideas/" class="btn">Let's Cook!</a>
+</div>
+
+</div>
+<!-- نهاية قسم ال Breakfast   -->
+
+<!-- قسم المفضلة -->
+<div id="Favorites" style="display: none; flex-direction: column; align-items: center; gap: 20px;">
+  <h2 style="text-align: center; width: 100%;">⭐ المفضلة</h2>
+  <div class="favorites-grid">
+    <!-- البطاقات ستضاف هنا -->
+  </div>
+</div>
+
+
+<script>
+// عند الضغط على قلب البطاقة
+document.querySelectorAll(".fav-btn").forEach(btn => {
+  btn.addEventListener("click", function(e) {
+    e.preventDefault();
+
+    const card = btn.closest(".mycard"); // البطاقة الأصلية
+    const icon = btn.querySelector("i");
+const favoritesGrid = document.querySelector("#Favorites .favorites-grid");
+
+    if (icon.classList.contains("fa-regular")) {
+      icon.classList.remove("fa-regular");
+      icon.classList.add("fa-solid");
+
+      // انسخ البطاقة وحطها في المفضلة
+      if (!card.dataset.favorited) { // تفادي التكرار
+        const clone = card.cloneNode(true);
+        favoritesGrid.appendChild(clone);
+        card.dataset.favorited = "true"; // علامة أنها مضافة
+      }
+    } else {
+      icon.classList.remove("fa-solid");
+      icon.classList.add("fa-regular");
+
+      // إزالة من المفضلة
+const clones = favoritesGrid.querySelectorAll(".mycard");
+clones.forEach(c => {
+  if (c.dataset.id === card.dataset.id) {
+    favoritesGrid.removeChild(c);
+    card.dataset.favorited = "";
+  }
+});
+    }
+  });
+});
+
+// اظهار الأقسام بدون إعادة تحميل
+function showSection(sectionId, e) {
+  e.preventDefault();
+  const sections = document.querySelectorAll('.section');
+  sections.forEach(sec => sec.style.display = 'none');
+
+  const target = document.getElementById(sectionId);
+  if(target) target.style.display = 'grid';
+}
+</script>
+
+</body>
+</html>
