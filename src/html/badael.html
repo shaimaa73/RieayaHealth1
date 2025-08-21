@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Recipe Card</title>
-<link href="https://fonts.googleapis.com/css2?family=Cairo&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
    <link rel="stylesheet" href="../css/mystyles.css">
 
   <style>
     body {
-      font-family: "Cairo", sans-serif;
+  font-family: 'Poppins', sans-serif;
 
     }
 
@@ -48,7 +48,7 @@ p {
   margin: 0 auto;    
   display: block;   
   width: fit-content; 
-  font-family: 'Cairo', sans-serif;
+  font-family: 'Poppins', sans-serif;
 }
 
 
@@ -79,82 +79,78 @@ p {
 <div class="bg"></div>
 <div class="content">
 
-      <h1>🌿 بدائل المكونات</h1>
-<p>اضغط على المكون لمعرفة البدائل الصحية له ⤵</p>
+     <h1>🌿 Ingredient Substitutes</h1>
+<p>Click on an ingredient to discover its healthy alternatives ⤵</p>
 
-  <div class="bgrid">
-    <!-- السكر -->
-    <div class="bcard" onclick="toggleAlt(this)">
-      <h2>🍬 السكر (Sugar)</h2>
-      <div class="alternatives">
-        <div class="alt green">Stevia - طبيعي، صفر سعرات تقريبًا</div>
-        <div class="alt green">Erythritol - قليل السعرات، لا يرفع سكر الدم</div>
-        <div class="alt yellow">Xylitol - مفيد للأسنان لكن قد يسبب غازات</div>
-        <div class="alt orange">Agave Syrup - غني بالفركتوز</div>
-        <div class="alt yellow">Honey - طبيعي لكنه غني بالسكر</div>
-      </div>
-    </div>
-
-    <!-- الزبدة -->
-    <div class="bcard" onclick="toggleAlt(this)">
-      <h2>🧈 الزبدة / الدهون</h2>
-      <div class="alternatives">
-        <div class="alt green">Olive Oil - مفيد للقلب</div>
-        <div class="alt green">Avocado Oil - صحي ومناسب للطهي</div>
-        <div class="alt yellow">Coconut Oil - دهون مشبعة طبيعية</div>
-        <div class="alt orange">Margarine - أقل صحية من الزيوت الطبيعية</div>
-        <div class="alt red">Butter - غني بالدهون المشبعة</div>
-      </div>
-    </div>
-
-    <!-- الحليب -->
-    <div class="bcard" onclick="toggleAlt(this)">
-      <h2>🥛 الحليب / منتجات الألبان</h2>
-      <div class="alternatives">
-        <div class="alt green">Almond Milk Unsweetened - قليل السعرات</div>
-        <div class="alt yellow">Oat Milk - يحتوي سكر طبيعي</div>
-        <div class="alt yellow">Soy Milk - بروتين جيد</div>
-        <div class="alt red">Cow Milk Full-fat - غني بالدهون المشبعة</div>
-        <div class="alt green">Lactose-Free Milk - آمن لمن لديهم حساسية</div>
-      </div>
-    </div>
-
-    <!-- الدقيق -->
-    <div class="bcard" onclick="toggleAlt(this)">
-      <h2>🌾 الدقيق / النشويات</h2>
-      <div class="alternatives">
-        <div class="alt green">Whole Wheat Flour - غني بالألياف</div>
-        <div class="alt green">Almond Flour - قليل الكربوهيدرات</div>
-        <div class="alt yellow">Oat Flour - يحتوي كربوهيدرات مرتفعة</div>
-        <div class="alt red">White Flour - يرفع السكر بسرعة</div>
-        <div class="alt green">Coconut Flour - غني بالألياف</div>
-      </div>
+<div class="bgrid">
+  <!-- Sugar -->
+  <div class="bcard" onclick="toggleAlt(this)">
+    <h2>🍬 Sugar</h2>
+    <div class="alternatives">
+      <div class="alt green">Stevia - Natural, almost zero calories</div>
+      <div class="alt green">Erythritol - Low-calorie, does not raise blood sugar</div>
+      <div class="alt yellow">Xylitol - Good for teeth but may cause gas</div>
+      <div class="alt orange">Agave Syrup - High in fructose</div>
+      <div class="alt yellow">Honey - Natural but high in sugar</div>
     </div>
   </div>
 
-</div>
+  <!-- Butter -->
+  <div class="bcard" onclick="toggleAlt(this)">
+    <h2>🧈 Butter / Fats</h2>
+    <div class="alternatives">
+      <div class="alt green">Olive Oil - Heart-healthy</div>
+      <div class="alt green">Avocado Oil - Healthy and good for cooking</div>
+      <div class="alt yellow">Coconut Oil - Natural saturated fat</div>
+      <div class="alt orange">Margarine - Less healthy than natural oils</div>
+      <div class="alt red">Butter - High in saturated fat</div>
+    </div>
+  </div>
 
+  <!-- Milk -->
+  <div class="bcard" onclick="toggleAlt(this)">
+    <h2>🥛 Milk / Dairy</h2>
+    <div class="alternatives">
+      <div class="alt green">Almond Milk Unsweetened - Low in calories</div>
+      <div class="alt yellow">Oat Milk - Contains natural sugar</div>
+      <div class="alt yellow">Soy Milk - Good protein source</div>
+      <div class="alt red">Cow Milk Full-fat - High in saturated fat</div>
+      <div class="alt green">Lactose-Free Milk - Safe for lactose intolerance</div>
+    </div>
+  </div>
+
+  <!-- Flour -->
+  <div class="bcard" onclick="toggleAlt(this)">
+    <h2>🌾 Flour / Starches</h2>
+    <div class="alternatives">
+      <div class="alt green">Whole Wheat Flour - High in fiber</div>
+      <div class="alt green">Almond Flour - Low in carbs</div>
+      <div class="alt yellow">Oat Flour - High in carbs</div>
+      <div class="alt red">White Flour - Raises blood sugar quickly</div>
+      <div class="alt green">Coconut Flour - High in fiber</div>
+    </div>
+  </div>
+</div>
 <!-- نظام الألوان -->
 <!-- العنوان -->
-<h2 class="btitle">دليل الألوان الغذائية</h2>
+<h2 class="btitle">Food Color Guide</h2>
 
-<!-- نظام الألوان أفقي -->
 <div class="legend-horizontal">
   <div class="item">
     <span class="dot green"></span>
-    <p><strong>أخضر</strong> = صحي جدًا / يمكن الاستهلاك بانتظام</p>
+    <p><strong>Green</strong> = Very healthy / Can be consumed regularly</p>
   </div>
   <div class="item">
     <span class="dot yellow"></span>
-    <p><strong>أصفر</strong> = متوسط الصحة / استهلاك معتدل</p>
+    <p><strong>Yellow</strong> = Moderately healthy / Consume in moderation</p>
   </div>
   <div class="item">
     <span class="dot orange"></span>
-    <p><strong>برتقالي</strong> = يجب الحذر / استهلاك محدود</p>
+    <p><strong>Orange</strong> = Caution advised / Limited consumption</p>
   </div>
   <div class="item">
     <span class="dot red"></span>
-    <p><strong>أحمر</strong> = غير صحي أو عالي المخاطر / استهلاك نادر جدًا</p>
+    <p><strong>Red</strong> = Unhealthy or high-risk / Very rare consumption</p>
   </div>
 </div>
 

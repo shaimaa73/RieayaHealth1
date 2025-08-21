@@ -1,6 +1,6 @@
 body{
     background-color: #FEFBF6;
-
+  /* font-family: 'Poppins', sans-serif; */
 }
 
 .cardh {
@@ -87,7 +87,6 @@ body{
 /* خصائص العنوان */
 
 .zigzag {
-
 position: absolute;
 display: flex;
 gap: 20px;
@@ -162,7 +161,7 @@ align-items: center;
 color: black;
 font-weight: normal;
 transform: rotate(45deg);
-font-size: 1.4em;
+font-size: 1.2em;
 }
 
 /* نهاية العنوان */
@@ -529,7 +528,7 @@ color: #333;
 
 .mycard .text .food {
    color: #A3A380;
-   text-align: right;
+   text-align: left;
    font-weight: bold;
    text-transform: uppercase;
    letter-spacing: 0.1em;
@@ -542,11 +541,12 @@ color: #333;
   margin:0 30px 0 0;
   font-size:0.95rem;
   display:inline-block;
+  
 }
 .mycard .info {
    margin: 10px 30px;
    color: #212129;
-   text-align: right;
+   text-align: left;
    flex: 1; /* يخلي الوصف ياخذ المساحة المتبقية */
 }
 
@@ -559,7 +559,7 @@ color: #333;
    text-align: center;
    padding: 12px;
    transition: 250ms;
-   margin-top: auto; /* هذا يضمن أن الزر يكون دائمًا في الأسفل */
+   margin-top: auto; 
 }
 .mycard a.btn:hover {
    background: #BB8588;
@@ -715,6 +715,7 @@ color: #333;
     overflow: hidden;
     transition: max-height 0.5s ease;
     margin-top: 10px;
+    
   }
 
   .exp-content p {
